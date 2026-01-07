@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- 测试文本（用于菜单功能） -->
+    <TextView
+        android:id="@+id/tvTestContent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="用于测试的内容\nHello Android!\n这是一个测试文本，用于演示菜单功能。"
+        android:textSize="16sp"
+        android:textColor="#000000"
+        android:lineSpacingExtra="8dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- 操作提示 -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="单击：显示通知和对话框\n长按：进入多选模式"
+        android:textSize="12sp"
+        android:textColor="#666666"
+        android:gravity="center"
+        android:padding="8dp"
+        android:background="#F5F5F5"
+        android:layout_marginBottom="16dp" />
+
+    <!-- ListView -->
+    <ListView
+        android:id="@+id/listView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:choiceMode="multipleChoiceModal"
+        android:divider="#DDDDDD"
+        android:dividerHeight="1dp" />
+
+</LinearLayout>
